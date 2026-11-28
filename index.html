@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SNS Post Manager</title>
+<style>
+html,body{margin:0;padding:0;height:100%;background:#ffffff;}
+iframe{border:0;display:block;width:100%;height:100%;height:100dvh;}
+</style>
+</head>
+<body>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbyyG1PQ7bzBbP6kp1YlCUNbQ6mX6RGh3_n-RgWebHtgc1nhp_ROvm2_SO9MW_2YgoI9Sw/exec"></iframe>
+<script>
+(function(){
+  var q = window.location.search || '';
+  if (q) {
+    document.getElementById('app').src = 'https://script.google.com/macros/s/AKfycbyyG1PQ7bzBbP6kp1YlCUNbQ6mX6RGh3_n-RgWebHtgc1nhp_ROvm2_SO9MW_2YgoI9Sw/exec' + q;
+  }
+})();
+</script>
+</body>
+</html>
